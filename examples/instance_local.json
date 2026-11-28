@@ -1,0 +1,777 @@
+{
+ "source": "live Windows Task Scheduler (read-only)",
+ "instance_id": "671bf92b",
+ "trigger_count": 77,
+ "triggers": [
+  {
+   "id": "\\AsusSystemAnalysis_<guid>",
+   "task_name": "AsusSystemAnalysis_<guid>",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-28T00:00:00",
+   "random_delay": null,
+   "rep_interval": "PT5M",
+   "rep_duration": null
+  },
+  {
+   "id": "\\AsusSystemDiagnosis_DriverQuality",
+   "task_name": "AsusSystemDiagnosis_DriverQuality",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-21T11:47:45",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Daily AI Agent Build",
+   "task_name": "Daily AI Agent Build",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-05-06T20:00:00",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\esp",
+   "task_name": "esp",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-06-01T03:00:00",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\MicrosoftEdgeUpdateTaskMachineCore",
+   "task_name": "MicrosoftEdgeUpdateTaskMachineCore",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-11-27T03:11:10",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\MicrosoftEdgeUpdateTaskMachineUA",
+   "task_name": "MicrosoftEdgeUpdateTaskMachineUA",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-11-27T02:41:10",
+   "random_delay": null,
+   "rep_interval": "PT1H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\NvDriverUpdateCheckDaily_{<guid>}",
+   "task_name": "NvDriverUpdateCheckDaily_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T12:25:37",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\NvProfileUpdaterDaily_{<guid>}",
+   "task_name": "NvProfileUpdaterDaily_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T12:25:17",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\NvTmRep_CrashReport1_{<guid>}",
+   "task_name": "NvTmRep_CrashReport1_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T12:25:37",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\NvTmRep_CrashReport2_{<guid>}",
+   "task_name": "NvTmRep_CrashReport2_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T18:25:37",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\NvTmRep_CrashReport3_{<guid>}",
+   "task_name": "NvTmRep_CrashReport3_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T00:25:37",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\NvTmRep_CrashReport4_{<guid>}",
+   "task_name": "NvTmRep_CrashReport4_{<guid>}",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-11T06:25:37",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\OneDrive Per-Machine Standalone Update Task",
+   "task_name": "OneDrive Per-Machine Standalone Update Task",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "1992-05-01T19:00:00",
+   "random_delay": "PT4H",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\OneDrive Reporting Task-<sid>",
+   "task_name": "OneDrive Reporting Task-<sid>",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-17T20:24:38",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\OneDrive Reporting Task-<sid>",
+   "task_name": "OneDrive Reporting Task-<sid>",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-17T20:24:38",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\update-<sid>",
+   "task_name": "update-<sid>",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-06-26T20:46:00",
+   "random_delay": null,
+   "rep_interval": "PT4H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\update-sys",
+   "task_name": "update-sys",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-06-26T21:46:00",
+   "random_delay": null,
+   "rep_interval": "PT4H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\ZoomUpdateTaskUser-<sid>",
+   "task_name": "ZoomUpdateTaskUser-<sid>",
+   "task_path": "\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-09-25T17:18:11",
+   "random_delay": null,
+   "rep_interval": "PT1H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\Apple\\AppleSoftwareUpdate",
+   "task_name": "AppleSoftwareUpdate",
+   "task_path": "\\Apple\\",
+   "trigger_type": "MSFT_TaskWeeklyTrigger",
+   "start": "2025-09-30T14:07:00",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\ASUS\\ASUSUpdateTaskMachineCore",
+   "task_name": "ASUSUpdateTaskMachineCore",
+   "task_path": "\\ASUS\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-10-20T18:47:17",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\ASUS\\ASUSUpdateTaskMachineUA",
+   "task_name": "ASUSUpdateTaskMachineUA",
+   "task_path": "\\ASUS\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-10-20T18:47:17",
+   "random_delay": null,
+   "rep_interval": "PT1H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\GoogleSystem\\GoogleUpdater\\GoogleUpdaterTaskSystem159.0.8140.0{<guid>}",
+   "task_name": "GoogleUpdaterTaskSystem159.0.8140.0{<guid>}",
+   "task_path": "\\GoogleSystem\\GoogleUpdater\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-11-13T01:30:16+05:30",
+   "random_delay": null,
+   "rep_interval": "PT1H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\GoogleUserPEH\\RunPlatformExperienceHelper_Daily",
+   "task_name": "RunPlatformExperienceHelper_Daily",
+   "task_path": "\\GoogleUserPEH\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2026-06-05T08:56:22+05:30",
+   "random_delay": "PT5M",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\GoogleUserPEH\\RunPlatformExperienceHelper_Metrics",
+   "task_name": "RunPlatformExperienceHelper_Metrics",
+   "task_path": "\\GoogleUserPEH\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-07-05T08:58:24+05:30",
+   "random_delay": "PT5S",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Actions Server",
+   "task_name": "Office Actions Server",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2025-01-01T00:00:00",
+   "random_delay": null,
+   "rep_interval": "PT1H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Automatic Updates 2.0",
+   "task_name": "Office Automatic Updates 2.0",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskWeeklyTrigger",
+   "start": "2010-12-16T03:00:00",
+   "random_delay": "PT12H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Background Push Maintenance",
+   "task_name": "Office Background Push Maintenance",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2010-01-01T10:15:43",
+   "random_delay": null,
+   "rep_interval": "PT12H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office ClickToRun Service Monitor",
+   "task_name": "Office ClickToRun Service Monitor",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2010-12-16T04:00:00",
+   "random_delay": "PT6H",
+   "rep_interval": "P1D",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T02:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T06:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T10:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T14:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T18:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates",
+   "task_name": "Office Feature Updates",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T22:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T02:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T06:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T10:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T14:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T18:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Feature Updates C2R Client",
+   "task_name": "Office Feature Updates C2R Client",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2017-01-01T22:10:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Office\\Office Startup Maintenance",
+   "task_name": "Office Startup Maintenance",
+   "task_path": "\\Microsoft\\Office\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-23T08:00:00",
+   "random_delay": "PT1H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Application Experience\\PcaPatchDbTask",
+   "task_name": "PcaPatchDbTask",
+   "task_path": "\\Microsoft\\Windows\\Application Experience\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2008-09-01T03:00:00",
+   "random_delay": "PT2H",
+   "rep_interval": "PT12H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\AppListBackup\\BackupNonMaintenance",
+   "task_name": "BackupNonMaintenance",
+   "task_path": "\\Microsoft\\Windows\\AppListBackup\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2022-01-01T00:00:00",
+   "random_delay": "PT4H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\CloudRestore\\Backup",
+   "task_name": "Backup",
+   "task_path": "\\Microsoft\\Windows\\CloudRestore\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2023-07-01T12:00:00",
+   "random_delay": "P1D",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\ConsentUX\\UnifiedConsent\\UnifiedConsentSyncTask",
+   "task_name": "UnifiedConsentSyncTask",
+   "task_path": "\\Microsoft\\Windows\\ConsentUX\\UnifiedConsent\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2024-09-01T12:00:00",
+   "random_delay": "PT2H",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\Consolidator",
+   "task_name": "Consolidator",
+   "task_path": "\\Microsoft\\Windows\\Customer Experience Improvement Program\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2004-01-02T00:00:00",
+   "random_delay": null,
+   "rep_interval": "PT6H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Data Integrity Scan\\Data Integrity Check And Scan",
+   "task_name": "Data Integrity Check And Scan",
+   "task_path": "\\Microsoft\\Windows\\Data Integrity Scan\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2011-01-01T23:00:00",
+   "random_delay": "PT1H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Device Information\\Device",
+   "task_name": "Device",
+   "task_path": "\\Microsoft\\Windows\\Device Information\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2008-09-01T03:00:00",
+   "random_delay": "PT2H",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\DeviceDirectoryClient\\RegisterDevicePeriodic24",
+   "task_name": "RegisterDevicePeriodic24",
+   "task_path": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2015-01-01T06:00:00",
+   "random_delay": "PT16H",
+   "rep_interval": "PT16H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\DeviceDirectoryClient\\RegisterDeviceWnsFallback",
+   "task_name": "RegisterDeviceWnsFallback",
+   "task_path": "\\Microsoft\\Windows\\DeviceDirectoryClient\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-12-15T13:09:00",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Flighting\\OneSettings\\RefreshCache",
+   "task_name": "RefreshCache",
+   "task_path": "\\Microsoft\\Windows\\Flighting\\OneSettings\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-28T19:33:43+05:30",
+   "random_delay": "PT1H",
+   "rep_interval": "PT3H48M",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Hotpatch\\Monitoring",
+   "task_name": "Monitoring",
+   "task_path": "\\Microsoft\\Windows\\Hotpatch\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2000-01-01T03:00:00",
+   "random_delay": "PT30M",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\InstallService\\ScanForUpdates",
+   "task_name": "ScanForUpdates",
+   "task_path": "\\Microsoft\\Windows\\InstallService\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2014-01-01T05:30:00+05:30",
+   "random_delay": "P1D",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\InstallService\\ScanForUpdates",
+   "task_name": "ScanForUpdates",
+   "task_path": "\\Microsoft\\Windows\\InstallService\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2014-01-01T05:30:00+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\InstallService\\SmartRetry",
+   "task_name": "SmartRetry",
+   "task_path": "\\Microsoft\\Windows\\InstallService\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-27T23:37:20+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\InstallService\\SmartRetry",
+   "task_name": "SmartRetry",
+   "task_path": "\\Microsoft\\Windows\\InstallService\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2014-01-01T05:30:00+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Printing\\PrinterCleanupTask",
+   "task_name": "PrinterCleanupTask",
+   "task_path": "\\Microsoft\\Windows\\Printing\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2020-01-01T12:00:00",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\PushToInstall\\Registration",
+   "task_name": "Registration",
+   "task_path": "\\Microsoft\\Windows\\PushToInstall\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-28T11:45:23",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Setup\\PITRTask",
+   "task_name": "PITRTask",
+   "task_path": "\\Microsoft\\Windows\\Setup\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-29T16:26:59",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Setup\\SetupRecoveryDataTask",
+   "task_name": "SetupRecoveryDataTask",
+   "task_path": "\\Microsoft\\Windows\\Setup\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-10-29T20:27:46",
+   "random_delay": "P1D",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\SvcRestartTask",
+   "task_name": "SvcRestartTask",
+   "task_path": "\\Microsoft\\Windows\\SoftwareProtectionPlatform\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2126-11-04T19:33:12+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Speech\\SpeechModelDownloadTask",
+   "task_name": "SpeechModelDownloadTask",
+   "task_path": "\\Microsoft\\Windows\\Speech\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2004-01-01T00:00:00",
+   "random_delay": "PT4H",
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Sustainability\\PowerGridForecastTask",
+   "task_name": "PowerGridForecastTask",
+   "task_path": "\\Microsoft\\Windows\\Sustainability\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2024-01-01T12:00:00",
+   "random_delay": "PT1H",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Scan",
+   "task_name": "Schedule Scan",
+   "task_path": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2019-01-01T12:00:00",
+   "random_delay": "PT1H30M",
+   "rep_interval": "PT6H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\UpdateOrchestrator\\Schedule Work",
+   "task_name": "Schedule Work",
+   "task_path": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-12-01T18:27:40+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\UpdateOrchestrator\\UIEOrchestrator",
+   "task_name": "UIEOrchestrator",
+   "task_path": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2000-01-01T03:00:00",
+   "random_delay": "P1D",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\UpdateOrchestrator\\USO_UxBroker",
+   "task_name": "USO_UxBroker",
+   "task_path": "\\Microsoft\\Windows\\UpdateOrchestrator\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2000-01-01T03:00:00",
+   "random_delay": "P1D",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\UsageAndQualityInsights\\UsageAndQualityInsights-MaintenanceTask",
+   "task_name": "UsageAndQualityInsights-MaintenanceTask",
+   "task_path": "\\Microsoft\\Windows\\UsageAndQualityInsights\\",
+   "trigger_type": "MSFT_TaskDailyTrigger",
+   "start": "2025-08-15T00:00:00",
+   "random_delay": "PT1H",
+   "rep_interval": "PT6H",
+   "rep_duration": "P1D"
+  },
+  {
+   "id": "\\Microsoft\\Windows\\WaaSMedic\\PerformRemediation",
+   "task_name": "PerformRemediation",
+   "task_path": "\\Microsoft\\Windows\\WaaSMedic\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2000-10-15T03:00:00",
+   "random_delay": "PT4H",
+   "rep_interval": "P7D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\Windows Error Reporting\\QueueReporting",
+   "task_name": "QueueReporting",
+   "task_path": "\\Microsoft\\Windows\\Windows Error Reporting\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2015-01-01T05:30:00+05:30",
+   "random_delay": "PT1H",
+   "rep_interval": "PT4H",
+   "rep_duration": null
+  },
+  {
+   "id": "\\Microsoft\\Windows\\WindowsUpdate\\Scheduled Start",
+   "task_name": "Scheduled Start",
+   "task_path": "\\Microsoft\\Windows\\WindowsUpdate\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2010-10-15T05:30:00+05:30",
+   "random_delay": "PT1M",
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\ActionCenterDeferralTask-{<guid>}",
+   "task_name": "ActionCenterDeferralTask-{<guid>}",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-28T00:05:00+05:30",
+   "random_delay": null,
+   "rep_interval": "PT15M",
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\ActionCenterRefreshForExpirationTask-{<guid>}",
+   "task_name": "ActionCenterRefreshForExpirationTask-{<guid>}",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2035-12-31T13:30:00+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\SoftLandingCreativeManagementTask",
+   "task_name": "SoftLandingCreativeManagementTask",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-03-20T21:48:00+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\SoftLandingCreativeManagementTask",
+   "task_name": "SoftLandingCreativeManagementTask",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-03-20T22:35:37+05:30",
+   "random_delay": null,
+   "rep_interval": "P1D",
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\SoftLandingDeferralTask-{<guid>}",
+   "task_name": "SoftLandingDeferralTask-{<guid>}",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2026-11-28T00:05:00+05:30",
+   "random_delay": null,
+   "rep_interval": "PT15M",
+   "rep_duration": null
+  },
+  {
+   "id": "\\SoftLanding\\<sid>\\SoftLandingRefreshForExpirationTask-{<guid>}",
+   "task_name": "SoftLandingRefreshForExpirationTask-{<guid>}",
+   "task_path": "\\SoftLanding\\<sid>\\",
+   "trigger_type": "MSFT_TaskTimeTrigger",
+   "start": "2035-12-31T13:30:00+05:30",
+   "random_delay": null,
+   "rep_interval": null,
+   "rep_duration": null
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "instance": "instance_local.json",
+  "triggers": 77,
+  "movable": 37,
+  "pinned": 40,
+  "activations_per_day": 702,
+  "horizon_minutes": 1440,
+  "zero_slack_lower_bound": 4,
+  "as_configured": {
+    "peak": 10,
+    "sum_squares": 1796,
+    "busiest_minute": 180
+  },
+  "random_delay": {
+    "trials": 400,
+    "mean_peak": 4.59,
+    "min_peak": 4,
+    "max_peak": 6,
+    "p95_peak": 5.0,
+    "mean_sum_squares": 1516.56
+  },
+  "greedy": {
+    "peak": 4,
+    "sum_squares": 1462,
+    "seconds": 0.012749699992127717
+  },
+  "coordinated": {
+    "peak": 4,
+    "sum_squares": 1478,
+    "proven_optimal": true,
+    "mip_gap": 0.0,
+    "seconds": 0.9106010999530554
+  },
+  "coordinated_level": {
+    "peak": 4,
+    "sum_squares": 1462,
+    "proven_optimal": true,
+    "seconds": 0.6663064999738708
+  },
+  "coordinated_slack15": {
+    "peak": 2,
+    "sum_squares": 756,
+    "proven_optimal": true,
+    "movable": 76,
+    "seconds": 10.079114300082438
+  }
+}

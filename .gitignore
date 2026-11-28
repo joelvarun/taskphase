@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+instance.json
+plan_preview.ps1
+.pytest_cache/
